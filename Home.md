@@ -1,4 +1,4 @@
-#Systemarchitektur
+# Systemarchitektur
 
 ## viControl: Benutzer-Schnittstelle
 * Initialisiere Kommunikation
