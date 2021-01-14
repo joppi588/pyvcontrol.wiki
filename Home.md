@@ -1,6 +1,6 @@
 # Systemarchitektur
 
-## viControl: Benutzer-Schnittstelle
+## viControl: API
 * Initialisiere Kommunikation
 * Sende Lese-Kommando 
 * Sende Schreib-Kommando
