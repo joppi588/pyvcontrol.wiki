@@ -6,6 +6,6 @@ Das API besteht aus den Klassen
 * viData
 
 
-# Systemarchitektur
+# Systemarchitektur (UML)
 * [Class diagram](https://github.com/joppi588/pyvcontrol/blob/master/doc/pyvcontrol.class.png)
 
